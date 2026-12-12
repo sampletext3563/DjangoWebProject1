@@ -1,0 +1,86 @@
+{% extends "app/layout.html" %}
+{% load static %}
+{% block content %}
+
+<!--<div class="jumbotron">
+    <h1>День Победы</h1>
+    <p class="lead">День Победы - праздник победы Красной армии и советского народа над нацистской Германией в Великой Отечественной войне 1941—1945 годов.</p>
+
+</div>-->
+<div id="myCarousel" class="carousel slide" data-ride="carousel" data-interval="20000">
+    <ol class="carousel-indicators">
+        <li data-target="#myCarousel" data-slide-to="1" class="active"></li>
+        <li data-target="#myCarousel" data-slide-to="2"></li>
+        <li data-target="#myCarousel" data-slide-to="3"></li>
+    </ol>
+    <div class="carousel-inner" role="listbox">
+        <div class="item active">
+            <img src="{% static 'app/content/st1.jpg'%} " alt="Первый слайд" class="img-responsive" />
+            <div class="carousel-caption" role="option">
+                <p>
+                    Битва за Москву
+                    <a class="btn btn-default" href="/blogpost/4/">
+                        Читать далее
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="{% static 'app/content/st2.jpg'%}" alt="Второй слайд" class="img-responsive" />
+            <div class="carousel-caption" role="option">
+                <p>
+                    Оборона Ленинграда
+                    <a class="btn btn-default" href="/blogpost/3/">
+                        Читать далее
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src=" {% static 'app/content/st3.jpg'%} " alt="Третий слайд" class="img-responsive" />
+            <div class="carousel-caption" role="option">
+                <p>
+                    День Победы
+                    <a class="btn btn-default" href="/blogpost/2/">
+                        Читать далее
+                    </a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <a class="left carousel-control" href="#myCarousel" role="button" data-slide="prev">
+        <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+    </a>
+
+    <a class="right carousel-control" href="#myCarousel" role="button" data-slide="next">
+        <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+    </a>
+
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+        <h2>Бессмертный полк</h2>
+        <p>
+            Общероссийское движение в память о героях-участниках Великой Отечественной войны, а также название акций-шествий, организуемых данным движением.
+        </p>
+
+    </div>
+    <div class="col-md-4">
+        <h2>Символика</h2>
+        <p>Георгиевская лента: её цвета (черный и оранжевый) символизируют «дым и пламя» и традиционно сопровождали высшие военные награды.</p>
+
+    </div>
+    <div class="col-md-4">
+        <h2>Малоизвестные факты</h2>
+        <p>9 мая не всегда было выходным: с 1948 по 1965 год этот день считался рабочим, а основные празднования и парады были возобновлены только к 20-летию Победы.</p>
+
+    </div>
+</div>
+
+{% endblock %}

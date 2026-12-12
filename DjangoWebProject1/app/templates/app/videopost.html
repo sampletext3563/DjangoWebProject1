@@ -1,0 +1,16 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+<h2>{{ title }}</h2>
+<hr />
+
+<div>
+    <h3>Видеоролик 1</h3>
+    <video src="/media/video1.mp4" controls="controls" width="500" height="300"></video>
+</div>
+<hr />
+<div>
+    <h3>Видеоролик 2</h3>
+    <video src="/media/video2.mp4" controls="controls" width="500" height="300"></video>
+</div>
+{% endblock %}

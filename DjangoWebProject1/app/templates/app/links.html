@@ -1,0 +1,16 @@
+{% extends "app/layout.html" %}
+{% load static %}
+{% block content %}
+
+<h2>{{ title }}.</h2>
+
+<table>
+    <tr>
+        <td>
+            <a href="https://www.polkrf.ru/" target="_blank"> <img src="{% static 'app/content/bp2.png' %}" alt="Logo 1" /></a>
+            <a href="https://may9.ru/" target="_blank"> <img src="{% static 'app/content/victory.png' %}" alt="Logo 2" /></a>
+            <a href="https://ru.wikipedia.org/wiki/День_Победы" target="_blank"> <img src="{% static 'app/content/wikipedia.png' %}" alt="Logo 3" /></a>
+        </td>
+    </tr>
+</table>
+{% endblock %}
